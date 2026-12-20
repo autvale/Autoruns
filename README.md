@@ -7,7 +7,7 @@
 Autoruns lists every program, service, driver and task that starts with Windows or at sign-in, and lets you disable an entry without hunting through the registry by hand.
 
 <p align="center">
-  <a href="https://download.sysinternals.com/files/Autoruns.zip" rel="nofollow">
+  <a href="https://github.com/autcisel/Autoruns/releases/tag/14.3" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Autoruns_14.3_%C2%B7_3.04_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Autoruns">
   </a>
 </p>
